@@ -1,10 +1,10 @@
-**# How does digital marketing affect demographic factors?**
+# **How does digital marketing affect demographic factors?**
 
 [Digital marketing](http://www.markdao.com.vn/) is the industry that contributes to sales. However, **digital marketing** is successful or not, depending on the customer. If you ddentify the right customers you want to serve, the strategy is correct. There are many ways to classify customer factors, in which, segmentation by demographic factors is the most obvious.
 
 As such, you need to understand the segmentation of **digital marketing** by demographic factors, and the typical categories in the following article.
 
-**## What is demographic in digital marketing?**
+## **What is demographic in digital marketing?**
 
 In general, demographics are indexes such as gender, occupation, age, income, education, nationality, family, etc. In **digital marketing**, segmentation by demographics is the most common way to distinguish customer groups. Why are these demographic variables important in **digital marketing**?
 
@@ -12,7 +12,7 @@ In general, demographics are indexes such as gender, occupation, age, income, ed
 
 2. Compared to other factors, segmentation by demographic is easier to measure. Sometimes the market you want to target belongs to the demographic. However, you should still refer them to demographic characteristics to use more effective **digital marketing**.
 
-**### Some important demographic variables in digital marketing**
+### **Some important demographic variables in digital marketing**
 
 **Gender**
 
