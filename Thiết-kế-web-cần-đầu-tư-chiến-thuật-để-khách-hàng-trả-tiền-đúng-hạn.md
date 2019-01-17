@@ -1,26 +1,26 @@
-**# Thiết kế web cần đầu tư chiến thuật để khách hàng trả tiền đúng hạn**
+# **Thiết kế web cần đầu tư chiến thuật để khách hàng trả tiền đúng hạn**
 
 **[Thiết kế web](http://www.markdao.com.vn/dich-vu/web-design-service)** xong rồi, nhưng khách hàng thì chưa thấy trả tiền đâu! Đây là vấn đề “không của riêng ai” trong ngành **thiết kế web**. Khách hàng hoãn thời hạn thanh toán, khách quên, bận công việc,... Có vô vàn lí do khiến khách hàng không thanh toán chi phí đúng thời hạn. Tuy nhiên chúng ta đã làm việc chăm chỉ và chúng ta xứng đáng nhận được số tiền đúng với thời hạn đã thỏa thuận. Thực chất, việc trì hoãn thanh toán luôn có cách giải quyết chắc chắn là kiện ra tòa nếu bạn có hợp đồng trong tay. Tuy nhiên trước khi đi đến giải pháp nghiêm trọng nhất, chúng ta có thể cân nhắc những cách giải quyết ít gây tổn hại nhất qua bài viết sau đây.
 
-**## Kiểm tra lại hợp đồng và gửi hóa đơn thanh toán dịch vụ thiết kế web**
+## **Kiểm tra lại hợp đồng và gửi hóa đơn thanh toán dịch vụ thiết kế web**
 
 Sẽ là một lợi thế cho bạn nếu như bạn luôn có hợp đồng với khách hàng trước khi tiến hành công việc **thiết kế web**. Trong hợp đồng đó, bạn đã nêu các điều khoản thanh toán như số tiền bạn được thanh toán và khi nào, thêm vào đó là khoản phí chậm nếu khách hàng không thanh toán đúng hạn. Khi đã có hợp đồng với đủ các điều lệ như thế thì thế mạnh thuộc về bạn. Hãy gửi lại một hóa đơn thanh toán cho khách hàng để họ biết rằng bạn vẫn đang chờ được trả tiền **thiết kế web**. Việc còn lại là...chờ đợi. Nếu sau 2 tuần vẫn không nhận được phản hồi, hãy tiếp tục gửi lại lần nữa và đính kèm ghi chú rằng bạn gửi lại hóa đơn lần nữa phòng trường hợp khách hàng không nhận được mail trước đó của bạn. Không một doanh nghiệp nào không kiểm tra mail trong tận 2 tuần. Do đó hãy chờ thêm khoảng 2 tuần để quyết định có nên bước sang giải pháp tiếp theo hay không.
 
-**### Thiết kế web không hề miễn phí, hãy tiếp tục gửi mail cho giám đốc kinh doanh**
+### **Thiết kế web không hề miễn phí, hãy tiếp tục gửi mail cho giám đốc kinh doanh**
 
 Một trường hợp có thể xảy ra là bạn đang không giao dịch với người trực tiếp chi tiền, mà người đó chỉ thuộc bộ phận dự án nào đấy cần **thiết kế web**. Vì vậy, có thể người đó đang gặp vấn đề không thể giải quyết thanh toán cho bạn. Lúc này hãy mạnh dạn gửi mail đến người quản lí tài chính của doanh nghiệp đó. Vậy làm sao để biết được thông tin của người quản lí tài chính? Nếu trên trang web không đề cập đến thì cách đơn giản nhất là gọi thẳng đến công ty, xin tên và email của người quản lí mà không cần trình bày quá chi tiết về bản thân mình là ai.
 
 Sau khi đã có thông tin của nhân vật quan trọng nhất, việc tiếp theo là bạn soạn một email chuyên nghiệp đính kèm bản sao hóa đơn thanh toán của bạn và hợp đồng mà cả 2 bên đã kí. Trong nội dung email, bạn cần nói cho người quản lý kinh doanh biết ngày bạn đã hoàn thành **thiết kế web**, đồng thời bạn đã gửi kèm bản sao hợp đồng cả bạn và đại diện công ty của họ đã ký cũng như hóa đơn chưa thanh toán. Hãy lịch sự và chuyên nghiệp, nhưng đừng ngần ngại cũng nêu rõ số ngày hóa đơn quá hạn. Nếu bạn đã thêm các khoản phí trễ vào hóa đơn vì người liên hệ ban đầu của bạn đã quá thời hạn thanh toán, hãy dịu lại và xem xét giảm các khoản phí trễ nói người đó biết rằng bạn sẵn sàng giảm phí nếu hóa đơn được thanh toán kịp thời. Mặc dù quyền thu phí trễ có thể được ghi trong hợp đồng, song hành động thiện chí này có thể giúp việc thanh toán nhanh hơn và thúc đẩy khả năng tiếp tục làm việc với công ty.
 
-**## Gọi điện thoại trực tiếp đến khách hàng để nhắc phí thiết kế web**
+## **Gọi điện thoại trực tiếp đến khách hàng để nhắc phí thiết kế web**
 
 Đôi khi một cuộc gọi điện thoại hiệu quả hơn nhiều chữ cái hoặc email. Nếu bạn đã sẵn sàng thực hiện cuộc gọi, hãy liên hệ với người quản lý doanh nghiệp. Hãy hỏi họ có nhận được email của bạn hay không. Câu hỏi này sẽ mở ra cánh cửa để họ thảo luận về tình huống của bạn. Họ sẽ nói rằng họ không biết bạn đang nói về điều gì, hoặc họ sẽ bắt đầu cho bạn biết tại sao họ không lên kế hoạch trả tiền cho việc **thiết kế web** cho bạn. Nếu họ không biết bạn đang nói gì, hãy gửi lại thông tin. Nếu khoản phí đang trên đường gửi đến, hãy lịch sự nói bạn rất vui khi nghe được tin này. Nhưng nếu họ nói họ không có ý định trả tiền cho bạn, hãy bình tĩnh tìm hiểu lý do gì khiến họ làm như vậy, và xem xét bạn có giải quyết được nó hay không. Nếu bạn thấy rằng bạn vẫn đang đấu tranh để đi đến một thỏa thuận mà vẫn không được trả tiền, hãy xem bước tiếp sau đây có thể giúp được bạn hay không.
 
-**### Gửi thư xác nhận hành động của bạn nếu khách hàng không thanh toán phí thiết kế web**
+### **Gửi thư xác nhận hành động của bạn nếu khách hàng không thanh toán phí thiết kế web**
 
 Nếu bạn vẫn không nhận được bất cứ phản hồi nào là sẽ được thanh toán phí **thiết kế web**, hay email để cho họ biết bạn đang lên kế hoạch thực hiện bước tiếp theo trong việc theo đuổi thanh toán của bạn. Thư được chứng nhận mang lại nhiều lợi ích hơn cho bạn khi bạn chuẩn bị đưa trận chiến ra tòa. Thư được chứng nhận của bạn có thể cho khách hàng biết bạn sắp nộp đơn kiện để nhận số tiền bạn nợ. Hãy thông báo rằng nếu bạn không nghe tin từ họ vào một ngày nào đó, bạn sẽ ra tòa để nộp các giấy tờ. Chỉ cần chắc chắn rằng bạn cung cấp cho họ một khoảng thời gian hợp lý. Lưu ý rằng văn phong vẫn cần lịch sự, không có ý xúc phạm và đặc biệt là không gửi thư xác nhận của bạn vào thứ 2 trong khi bạn gia hạn thanh toán phí **thiết kế web** cho khách hàng đến thứ 6.
 
-**### Đến lúc kết thúc theo đuổi thanh toán phí thiết kế web bằng việc ra tòa!**
+### **Đến lúc kết thúc theo đuổi thanh toán phí thiết kế web bằng việc ra tòa!**
 
 Những nỗ lực chuyên nghiệp của bạn để khắc phục tình trạng đã không được chú ý, và rõ ràng khách hàng này sẽ không trả tiền **thiết kế web** cho bạn bằng mọi giá. Đây là lúc bạn cần đưa khách hàng ra tòa nếu bạn muốn giải quyết đến cùng. Hãy tìm một luật sư uy tín có thể giúp bạn đưa ra những lời khuyên đúng đắn nhất.
 Một điều khó khăn khi bạn quyết định đưa nhau ra tòa đó là: bạn sẽ được trả tiền cho công việc **[thiết kế web](http://www.markdao.com.vn/dich-vu/web-design-service)** chăm chỉ, nhưng bạn có sẵn sàng đưa khách hàng của bạn ra tòa không? Có đáng giá thời gian, công sức và phí luật sư không? Quyết định cuối cùng của bạn là chọn giữa việc nộp đơn kiện hoặc viết toàn bộ trải nghiệm này và tiếp tục mà không thực hiện bất kỳ hành động pháp lý nào. Hãy suy nghĩ thật kĩ để đưa ra những lựa chọn thông minh nhất!
